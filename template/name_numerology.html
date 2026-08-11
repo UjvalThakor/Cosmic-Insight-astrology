@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Name Numerology & Correction - Cosmic Insight</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c20 0%, #1a103c 50%, #2b1055 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 3rem;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 2rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #a855f7;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+            width: 100%;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, #f472b6, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .form-group {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        input[type="text"],
+        input[type="number"] {
+            flex: 1;
+            padding: 1rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(0, 0, 0, 0.3);
+            color: #fff;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        button {
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            border: none;
+            background: linear-gradient(135deg, #8b5cf6, #ec4899);
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(236, 72, 153, 0.4);
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .result-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .result-box .num {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #38bdf8;
+            margin: 0.5rem 0;
+        }
+
+        .suggestions-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .suggestions-list li {
+            background: rgba(168, 85, 247, 0.15);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            padding: 0.8rem 1.2rem;
+            border-radius: 10px;
+            margin-bottom: 0.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tag {
+            background: #ec4899;
+            color: white;
+            font-size: 0.8rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+        }
+
+        footer {
+            margin-top: auto;
+            text-align: center;
+            padding: 2rem;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Cosmic Insight</div>
+        <div class="nav-links">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'yourplane' %}">Lo Shu Grid</a>
+            <a href="{% url 'marriage_score' %}">Matchmaking</a>
+            <a href="{% url 'profile' %}">Profile</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h1>Name Numerology & Correction Engine</h1>
+            <p>Analyze your full name's vibration under the Chaldean & Pythagorean systems and find harmonious spelling
+                tweaks.</p>
+
+            <form method="GET" action="{% url 'name_numerology' %}">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Enter Full Name (e.g. Rahul Sharma)" value="{{ name }}"
+                        required>
+                    <input type="number" name="mulank" placeholder="Target Driver/Mulank (1-9)"
+                        value="{{ target_mulank }}" min="1" max="9">
+                    <button type="submit">Analyze Vibrations</button>
+                </div>
+            </form>
+        </div>
+
+        {% if result %}
+        <div class="card">
+            <h2>Vibration Analysis Results for "{{ result.name }}"</h2>
+            <div class="results-grid">
+                <div class="result-box">
+                    <h3>Chaldean Expression</h3>
+                    <div class="num">{{ result.chaldean_expression }}</div>
+                    <small>Raw Sum: {{ result.chaldean_raw }}</small>
+                </div>
+                <div class="result-box">
+                    <h3>Pythagorean Expression</h3>
+                    <div class="num">{{ result.pythagorean_expression }}</div>
+                    <small>Raw Sum: {{ result.pythagorean_raw }}</small>
+                </div>
+                <div class="result-box">
+                    <h3>Soul Urge (Vowels)</h3>
+                    <div class="num">{{ result.soul_urge }}</div>
+                    <small>Inner Desire</small>
+                </div>
+                <div class="result-box">
+                    <h3>Personality (Consonants)</h3>
+                    <div class="num">{{ result.personality }}</div>
+                    <small>External Mask</small>
+                </div>
+            </div>
+        </div>
+
+        {% if corrections and corrections.suggestions %}
+        <div class="card">
+            <h2>Harmonious Name Spelling Suggestions</h2>
+            <p>To align your Chaldean name vibration with your Target Mulank <strong>({{ target_mulank }})</strong>, try
+                these spellings:</p>
+            <ul class="suggestions-list">
+                {% for suggestion in corrections.suggestions %}
+                <li>
+                    <span>{{ suggestion }}</span>
+                    <span class="tag">Harmonious Vibe {{ target_mulank }}</span>
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+        {% endif %}
+    </div>
+
+    <footer>
+        &copy; 2026 Cosmic Insight Astrology. All rights reserved.
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,127 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-11 11:00+0000\n"
+"PO-Revision-Date: 2026-08-11 11:00+0000\n"
+"Last-Translator: Cosmic Insights\n"
+"Language-Team: gu\n"
+"Language: gu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Home"
+msgstr "હોમ"
+
+msgid "Mulank & Bhagiyank"
+msgstr "મૂળાંક અને ભાગ્યાંક"
+
+msgid "Lucky Number"
+msgstr "લકી નંબર"
+
+msgid "Marriage Score"
+msgstr "લગ્ન મિલાન"
+
+msgid "Your Plans"
+msgstr "તમારી યોજનાઓ"
+
+msgid "Name Numerology"
+msgstr "નામ અંકશાસ્ત્ર"
+
+msgid "Vedic Kundali"
+msgstr "વૈદિક કુંડળી"
+
+msgid "Profile"
+msgstr "પ્રોફાઇલ"
+
+msgid "Sign In"
+msgstr "સાઇન ઇન કરો"
+
+msgid "Sign Out"
+msgstr "સાઇન આઉટ"
+
+msgid "Cosmic Insights"
+msgstr "કોસ્મિક ઇનસાઇટ્સ"
+
+msgid "Ancient Vedic Numerology · Celestial Wisdom"
+msgstr "પ્રાચીન વૈદિક અંકશાસ્ત્ર · દિવ્ય જ્ઞાન"
+
+msgid "Discover Your Cosmic Blueprint"
+msgstr "તમારું દિવ્ય બ્લૂપ્રિન્ટ શોધો"
+
+msgid "Numerology and astrology reveal your life path through numbers and celestial patterns. Uncover the sacred mathematics woven into your existence."
+msgstr "અંકશાસ્ત્ર અને જ્યોતિષશાસ્ત્ર સંખ્યાઓ અને ખગોળીય પેટર્ન દ્વારા તમારા જીવનનો માર્ગ દર્શાવે છે."
+
+msgid "Enter Your Date of Birth"
+msgstr "તમારી જન્મ તારીખ દાખલ કરો"
+
+msgid "DATE OF BIRTH"
+msgstr "જન્મ તારીખ"
+
+msgid "Calculate Blueprint"
+msgstr "ગણતરી કરો"
+
+msgid "Sacred Services"
+msgstr "પવિત્ર સેવાઓ"
+
+msgid "What We Reveal"
+msgstr "અમે શું દર્શાવીએ છીએ"
+
+msgid "Explore"
+msgstr "એક્સપ્લોર કરો"
+
+msgid "Today's Vedic Panchang"
+msgstr "આજનું વૈદિક પંચાંગ"
+
+msgid "Daily Rashifal & Horoscopes"
+msgstr "દૈનિક રાશિફળ"
+
+msgid "Prashna Oracle Card"
+msgstr "પ્રશ્ન ઓરેકલ કાર્ડ"
+
+msgid "108 Japa Mala"
+msgstr "108 જપ માળા"
+
+msgid "Gemstone Advisor"
+msgstr "રત્ન સલાહકાર"
+
+msgid "AI Celestial Advisor"
+msgstr "એઆઈ દિવ્ય સલાહકાર"
+
+msgid "Welcome back, Seeker"
+msgstr "ફરી સ્વાગત છે, સાધક"
+
+msgid "Enter your mobile number to access your cosmic reading"
+msgstr "તમારી કોસ્મિક રીડિંગ મેળવવા માટે તમારો મોબાઇલ નંબર દાખલ કરો"
+
+msgid "MOBILE NUMBER"
+msgstr "મોબાઇલ નંબર"
+
+msgid "Enter the Cosmos"
+msgstr "પ્રવેશ કરો"
+
+msgid "Please enter mobile number"
+msgstr "કૃપા કરીને મોબાઇલ નંબર દાખલ કરો"
+
+msgid "Please enter valid 10-digit mobile number"
+msgstr "કૃપા કરીને 10 અંકનો માન્ય મોબાઇલ નંબર દાખલ કરો"
+
+msgid "Cosmic Turtle Magic Square"
+msgstr "કોસ્મિક કાચબો જાદુઈ ચોરસ"
+
+msgid "Generate Magic Square"
+msgstr "જાદુઈ ચોરસ બનાવો"
+
+msgid "Vedic Kundali Chart"
+msgstr "વૈદિક કુંડળી ચાર્ટ"
+
+msgid "Generate Kundali"
+msgstr "કુંડળી બનાવો"
+
+msgid "Name Energy & Correction"
+msgstr "નામ ઊર્જા અને સુધારો"
+
+msgid "Analyze Name"
+msgstr "વિશ્લેષણ કરો"
+

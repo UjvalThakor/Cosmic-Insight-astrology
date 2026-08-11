@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janam Kundali & Vedic Chart - Cosmic Insight</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Cormorant+Garamond:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #090514 0%, #150a2a 50%, #250a40 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 3rem;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(240, 192, 96, 0.2);
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #f0c060;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 1.8rem;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #f0c060;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+            width: 100%;
+        }
+
+        .card {
+            background: rgba(20, 10, 38, 0.85);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(240, 192, 96, 0.25);
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #f0c060, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.2rem;
+            margin-top: 1.5rem;
+        }
+
+        input {
+            padding: 0.9rem 1.2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(240, 192, 96, 0.3);
+            background: rgba(0, 0, 0, 0.4);
+            color: #fff;
+            outline: none;
+            font-size: 1rem;
+        }
+
+        button.btn-submit {
+            grid-column: 1 / -1;
+            padding: 1rem;
+            border-radius: 12px;
+            border: none;
+            background: linear-gradient(135deg, #f0c060, #d4547a);
+            color: #000;
+            font-weight: 700;
+            font-size: 1.05rem;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button.btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(240, 192, 96, 0.4);
+        }
+
+        .kundali-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        @media (max-width: 900px) {
+            .kundali-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* NORTH INDIAN KUNDALI CHART SVG */
+        .chart-box {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            margin: 0 auto;
+            aspect-ratio: 1 / 1;
+            background: rgba(10, 5, 20, 0.9);
+            border: 2px solid #f0c060;
+            border-radius: 16px;
+            box-shadow: 0 0 30px rgba(240, 192, 96, 0.2);
+        }
+
+        .chart-box svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .dosha-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.6rem 1.2rem;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-right: 0.8rem;
+            margin-top: 0.8rem;
+        }
+
+        .dosha-badge.danger {
+            background: rgba(239, 68, 68, 0.2);
+            border: 1px solid #ef4444;
+            color: #fca5a5;
+        }
+
+        .dosha-badge.success {
+            background: rgba(34, 197, 94, 0.2);
+            border: 1px solid #22c55e;
+            color: #86efac;
+        }
+
+        .table-custom {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        .table-custom th,
+        .table-custom td {
+            padding: 0.8rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .table-custom th {
+            color: #f0c060;
+            font-weight: 600;
+        }
+
+        .badge-rashi {
+            background: rgba(168, 85, 247, 0.2);
+            color: #c084fc;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="{% url 'home' %}" class="logo">
+            <i class="fas fa-sun"></i> Cosmic Insight
+        </a>
+        <div class="nav-links">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'yourplane' %}">Lo Shu Grid</a>
+            <a href="{% url 'kundali' %}" class="active">Vedic Kundali</a>
+            <a href="{% url 'name_numerology' %}">Name Numerology</a>
+            <a href="{% url 'marriage_score' %}">Matchmaking</a>
+            <a href="{% url 'profile' %}">Profile</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h1>AstroTalk-Style Janam Kundali Generator</h1>
+            <p>Generate your birth chart, 12-house planetary positions, Manglik & Kaal Sarp Dosha status, and
+                Vimshottari Mahadasha timeline.</p>
+
+            <form method="POST" action="{% url 'kundali' %}">
+                {% csrf_token %}
+                <div class="form-grid">
+                    <div>
+                        <label style="font-size:0.85rem;color:#f0c060;display:block;margin-bottom:0.4rem;">Date of
+                            Birth</label>
+                        <input type="text" name="dob" value="{{ dob }}" placeholder="DD/MM/YYYY" required>
+                    </div>
+                    <div>
+                        <label style="font-size:0.85rem;color:#f0c060;display:block;margin-bottom:0.4rem;">Time of
+                            Birth</label>
+                        <input type="time" name="birth_time" value="{{ birth_time }}" required>
+                    </div>
+                    <div>
+                        <label style="font-size:0.85rem;color:#f0c060;display:block;margin-bottom:0.4rem;">Birth Place /
+                            City</label>
+                        <input type="text" name="birth_place" value="{{ birth_place }}"
+                            placeholder="City (e.g. Delhi, Mumbai)" required>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fas fa-star"></i> Generate Janam Kundali</button>
+                </div>
+            </form>
+        </div>
+
+        {% if kundali %}
+        <div class="card">
+            <div class="kundali-layout">
+                <!-- NORTH INDIAN DIAMOND KUNDALI CHART -->
+                <div>
+                    <h2 style="font-family:'Cormorant Garamond',serif;color:#f0c060;margin-bottom:1rem;">North Indian
+                        Lagna Chart</h2>
+                    <div class="chart-box">
+                        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Outer Frame & Diagonals -->
+                            <rect x="10" y="10" width="380" height="380" fill="none" stroke="#f0c060"
+                                stroke-width="2" />
+                            <line x1="10" y1="10" x2="390" y2="390" stroke="#f0c060" stroke-width="1.5" />
+                            <line x1="390" y1="10" x2="10" y2="390" stroke="#f0c060" stroke-width="1.5" />
+
+                            <!-- Inner Diamond -->
+                            <polygon points="200,10 390,200 200,390 10,200" fill="none" stroke="#f0c060"
+                                stroke-width="2" />
+
+                            <!-- House 1 (Lagna / Top Diamond) -->
+                            <text x="200" y="70" fill="#f0c060" font-size="14" font-weight="bold" text-anchor="middle">H1 ({{ kundali.lagna }})</text>
+                            <text x="200" y="100" fill="#ec4899" font-size="12" text-anchor="middle">
+                                {% for p in kundali.houses_map.1 %}{{ p }} {% empty %}Lagna{% endfor %}
+                            </text>
+
+                            <!-- House 2 -->
+                            <text x="100" y="50" fill="#aaa" font-size="11" text-anchor="middle">H2</text>
+                            <text x="100" y="70" fill="#86efac" font-size="11" text-anchor="middle">{% for p in kundali.houses_map.2 %}{{ p }} {% endfor %}</text>
+
+                            <!-- House 4 -->
+                            <text x="70" y="200" fill="#aaa" font-size="11" text-anchor="middle">H4</text>
+                            <text x="70" y="220" fill="#86efac" font-size="11" text-anchor="middle">{% for p in kundali.houses_map.4 %}{{ p }} {% endfor %}</text>
+
+                            <!-- House 7 -->
+                            <text x="200" y="330" fill="#aaa" font-size="11" text-anchor="middle">H7</text>
+                            <text x="200" y="350" fill="#86efac" font-size="11" text-anchor="middle">{% for p in kundali.houses_map.7 %}{{ p }} {% endfor %}</text>
+
+                            <!-- House 10 -->
+                            <text x="330" y="200" fill="#aaa" font-size="11" text-anchor="middle">H10</text>
+                            <text x="330" y="220" fill="#86efac" font-size="11" text-anchor="middle">{% for p in kundali.houses_map.10 %}{{ p }} {% endfor %}</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- KEY ASTRO SUMMARY & DOSHAS -->
+                <div>
+                    <h2 style="font-family:'Cormorant Garamond',serif;color:#f0c060;margin-bottom:1rem;">Vedic Astro
+                        Summary</h2>
+                    <p style="margin-bottom:0.8rem;"><strong>Ascendant / Lagna:</strong> <span class="badge-rashi">{{
+                            kundali.lagna }}</span></p>
+                    <p style="margin-bottom:0.8rem;"><strong>Moon Sign (Rashi):</strong> <span class="badge-rashi">{{
+                            kundali.moon_rashi }}</span></p>
+                    <p style="margin-bottom:0.8rem;"><strong>Sun Sign:</strong> <span class="badge-rashi">{{
+                            kundali.sun_rashi }}</span></p>
+                    <p style="margin-bottom:1.2rem;"><strong>Current Mahadasha:</strong> <strong
+                            style="color:#f0c060;">{{ kundali.current_dasha }} Mahadasha</strong></p>
+
+                    <h3 style="font-size:1.1rem;color:#e2e8f0;margin-top:1.5rem;margin-bottom:0.5rem;">Dosha Analysis
+                    </h3>
+                    <div>
+                        {% if kundali.manglik_dosha.present %}
+                        <span class="dosha-badge danger"><i class="fas fa-exclamation-triangle"></i> Manglik Dosha (Mars
+                            in House {{ kundali.manglik_dosha.mars_house }})</span>
+                        {% else %}
+                        <span class="dosha-badge success"><i class="fas fa-check-circle"></i> Non-Manglik</span>
+                        {% endif %}
+
+                        {% if kundali.kaalsarp_dosha.present %}
+                        <span class="dosha-badge danger"><i class="fas fa-exclamation-triangle"></i> Kaal Sarp Dosha
+                            Present</span>
+                        {% else %}
+                        <span class="dosha-badge success"><i class="fas fa-check-circle"></i> No Kaal Sarp Dosha</span>
+                        {% endif %}
+                    </div>
+
+                    <div
+                        style="margin-top:1.5rem;background:rgba(255,255,255,0.05);padding:1rem;border-radius:12px;border-left:4px solid #f0c060;">
+                        <h4 style="color:#f0c060;margin-bottom:0.3rem;">Vedic Astro Remedies</h4>
+                        <p style="font-size:0.9rem;color:#cbd5e1;">{{ kundali.manglik_dosha.remedy }} {{
+                            kundali.kaalsarp_dosha.remedy }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PLANETARY POSITIONS TABLE -->
+        <div class="card">
+            <h2 style="font-family:'Cormorant Garamond',serif;color:#f0c060;margin-bottom:1rem;">9 Graha Positions &
+                Nakshatra Details</h2>
+            <table class="table-custom">
+                <thead>
+                    <tr>
+                        <th>Planet (Graha)</th>
+                        <th>House (Bhava)</th>
+                        <th>Zodiac Sign (Rashi)</th>
+                        <th>Nakshatra</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for p in kundali.planets %}
+                    <tr>
+                        <td><strong>{{ p.name }}</strong></td>
+                        <td>House {{ p.house }}</td>
+                        <td><span class="badge-rashi">{{ p.rashi }}</span></td>
+                        <td>{{ p.nakshatra }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% endif %}
+    </div>
+</body>
+
+</html>

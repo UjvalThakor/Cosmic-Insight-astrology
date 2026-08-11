@@ -1,0 +1,127 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-11 11:00+0000\n"
+"PO-Revision-Date: 2026-08-11 11:00+0000\n"
+"Last-Translator: Cosmic Insights\n"
+"Language-Team: en\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "Mulank & Bhagiyank"
+msgstr "Mulank & Bhagiyank"
+
+msgid "Lucky Number"
+msgstr "Lucky Number"
+
+msgid "Marriage Score"
+msgstr "Marriage Score"
+
+msgid "Your Plans"
+msgstr "Your Plans"
+
+msgid "Name Numerology"
+msgstr "Name Numerology"
+
+msgid "Vedic Kundali"
+msgstr "Vedic Kundali"
+
+msgid "Profile"
+msgstr "Profile"
+
+msgid "Sign In"
+msgstr "Sign In"
+
+msgid "Sign Out"
+msgstr "Sign Out"
+
+msgid "Cosmic Insights"
+msgstr "Cosmic Insights"
+
+msgid "Ancient Vedic Numerology · Celestial Wisdom"
+msgstr "Ancient Vedic Numerology · Celestial Wisdom"
+
+msgid "Discover Your Cosmic Blueprint"
+msgstr "Discover Your Cosmic Blueprint"
+
+msgid "Numerology and astrology reveal your life path through numbers and celestial patterns. Uncover the sacred mathematics woven into your existence."
+msgstr "Numerology and astrology reveal your life path through numbers and celestial patterns. Uncover the sacred mathematics woven into your existence."
+
+msgid "Enter Your Date of Birth"
+msgstr "Enter Your Date of Birth"
+
+msgid "DATE OF BIRTH"
+msgstr "DATE OF BIRTH"
+
+msgid "Calculate Blueprint"
+msgstr "Calculate Blueprint"
+
+msgid "Sacred Services"
+msgstr "Sacred Services"
+
+msgid "What We Reveal"
+msgstr "What We Reveal"
+
+msgid "Explore"
+msgstr "Explore"
+
+msgid "Today's Vedic Panchang"
+msgstr "Today's Vedic Panchang"
+
+msgid "Daily Rashifal & Horoscopes"
+msgstr "Daily Rashifal & Horoscopes"
+
+msgid "Prashna Oracle Card"
+msgstr "Prashna Oracle Card"
+
+msgid "108 Japa Mala"
+msgstr "108 Japa Mala"
+
+msgid "Gemstone Advisor"
+msgstr "Gemstone Advisor"
+
+msgid "AI Celestial Advisor"
+msgstr "AI Celestial Advisor"
+
+msgid "Welcome back, Seeker"
+msgstr "Welcome back, Seeker"
+
+msgid "Enter your mobile number to access your cosmic reading"
+msgstr "Enter your mobile number to access your cosmic reading"
+
+msgid "MOBILE NUMBER"
+msgstr "MOBILE NUMBER"
+
+msgid "Enter the Cosmos"
+msgstr "Enter the Cosmos"
+
+msgid "Please enter mobile number"
+msgstr "Please enter mobile number"
+
+msgid "Please enter valid 10-digit mobile number"
+msgstr "Please enter valid 10-digit mobile number"
+
+msgid "Cosmic Turtle Magic Square"
+msgstr "Cosmic Turtle Magic Square"
+
+msgid "Generate Magic Square"
+msgstr "Generate Magic Square"
+
+msgid "Vedic Kundali Chart"
+msgstr "Vedic Kundali Chart"
+
+msgid "Generate Kundali"
+msgstr "Generate Kundali"
+
+msgid "Name Energy & Correction"
+msgstr "Name Energy & Correction"
+
+msgid "Analyze Name"
+msgstr "Analyze Name"
+
